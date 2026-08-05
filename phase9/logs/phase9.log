@@ -1,0 +1,74 @@
+2026-08-01 15:11:02 | INFO    | phase9.mcp.server        | MCPServer ready | tools registered: ['textract', 'translate', 'comprehend']
+2026-08-01 15:11:02 | INFO    | phase9.mcp.client        | MCPClient connected to MCPServer
+2026-08-01 15:11:21 | INFO    | phase9.app               | Run requested | file=TradeConfirmation_Sample2.pdf | mode=Correct | lang=en
+2026-08-01 15:11:21 | INFO    | phase9.app               | Saved upload to C:\Users\Gaurav\Capstone_IITM\phase9\temp.pdf
+2026-08-01 15:11:21 | INFO    | phase9.orchestrator.mcp  | ======================================================================
+2026-08-01 15:11:21 | INFO    | phase9.orchestrator.mcp  | ORCHESTRATOR RUN (via MCP)
+2026-08-01 15:11:21 | INFO    | phase9.orchestrator.mcp  | Prompt: Extract attributes from this trade confirmation | file=C:\Users\Gaurav\Capstone_IITM\phase9\temp.pdf | lang=en
+2026-08-01 15:11:21 | INFO    | phase9.orchestrator.mcp  | Tools offered to the LLM: ['textract', 'translate', 'comprehend', 'extract_attributes']
+2026-08-01 15:11:22 | INFO    | phase9.reasoning         | ======================================================================
+2026-08-01 15:11:22 | INFO    | phase9.reasoning         | STEP 1 | asking the LLM what to do next
+2026-08-01 15:11:24 | ERROR   | phase9.reasoning         | LLM ERROR: BadRequestError: Error code: 400 - {'error': {'code': None, 'message': 'Insufficient budget available.', 'param': None, 'type': 'invalid_request_error'}}
+2026-08-01 15:11:24 | ERROR   | phase9.orchestrator.mcp  | Orchestrator run failed | type=BadRequestError | msg=Error code: 400 - {'error': {'code': None, 'message': 'Insufficient budget available.', 'param': None, 'type': 'invalid_request_error'}}
+Traceback (most recent call last):
+  File "C:\Users\Gaurav\Capstone_IITM\phase9\orchestrator_agent.py", line 284, in run_orchestrator_with_trace
+    result = agent.invoke({"input": question}, config={"callbacks": [handler]})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain\chains\base.py", line 165, in invoke
+    self._call(inputs, run_manager=run_manager)
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain\agents\agent.py", line 1625, in _call
+    next_step_output = self._take_next_step(
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain\agents\agent.py", line 1325, in _take_next_step
+    list(
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain\agents\agent.py", line 1352, in _iter_next_step
+    output = self._action_agent.plan(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain\agents\agent.py", line 800, in plan
+    full_output = self.llm_chain.predict(callbacks=callbacks, **full_inputs)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain\chains\llm.py", line 325, in predict
+    return self(kwargs, callbacks=callbacks)[self.output_key]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_core\_api\deprecation.py", line 193, in warning_emitting_wrapper
+    return wrapped(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain\chains\base.py", line 410, in __call__
+    return self.invoke(
+           ^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain\chains\base.py", line 165, in invoke
+    self._call(inputs, run_manager=run_manager)
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain\chains\llm.py", line 127, in _call
+    response = self.generate([inputs], run_manager=run_manager)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain\chains\llm.py", line 139, in generate
+    return self.llm.generate_prompt(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1025, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_core\language_models\chat_models.py", line 842, in generate
+    self._generate_with_cache(
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1091, in _generate_with_cache
+    result = self._generate(
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_openai\chat_models\base.py", line 1184, in _generate
+    raise e
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\langchain_openai\chat_models\base.py", line 1179, in _generate
+    raw_response = self.client.with_raw_response.create(**payload)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\openai\_legacy_response.py", line 364, in wrapped
+    return cast(LegacyAPIResponse[R], func(*args, **kwargs))
+                                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\openai\_utils\_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1147, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\openai\_base_client.py", line 1259, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gaurav\AppData\Local\Programs\Python\Python312\Lib\site-packages\openai\_base_client.py", line 1047, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'error': {'code': None, 'message': 'Insufficient budget available.', 'param': None, 'type': 'invalid_request_error'}}

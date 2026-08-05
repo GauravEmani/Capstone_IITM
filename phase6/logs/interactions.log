@@ -1,0 +1,2 @@
+2026-07-26T14:25:52.736328 | TOOL: textract | STATUS: success | DETAILS: Extracted from temp.pdf
+2026-07-26T14:25:57.190515 | TOOL: extract_attributes | STATUS: success | DETAILS: LLM extraction complete

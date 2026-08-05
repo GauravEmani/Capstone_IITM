@@ -1,0 +1,42 @@
+{
+  "long_term": {
+    "archived_sessions": [
+      {
+        "archived_at": "2026-07-29T16:04:11.525253",
+        "entries": [
+          {
+            "prompt": "Extract attributes from this trade confirmation",
+            "file_name": "FXXXXXXTrade Confirmation Report July 31, 2017 - Interactive Brokers.mhtml",
+            "lang": "en",
+            "output": "```json\n{\n  \"attributes\": {\n    \"document_type\": \"trade confirmation\",\n    \"masked_content\": true\n  }\n}\n```"
+          },
+          {
+            "prompt": "Extract attributes from this trade confirmation",
+            "file_name": "FXXXXXXTrade Confirmation Report July 31, 2017 - Interactive Brokers.mhtml",
+            "lang": "en",
+            "output": "The extracted text has been masked for PII compliance. Now, I will proceed to extract attributes from the masked text. \n\n---\n\n**Extracted Attributes:**\n```json\n{\n  \"attributes\": {\n    \"document_type\": \"trade confirmation\",\n    \"account_information\": {\n      \"name\": \"ACME Management, LLC\",\n      \"account_alias\": \"Master Acct-FXXXXXX\",\n      \"account_id\": \"FXXXXXX(Consolidated)\",\n      \"accounts_included\": [\"FXXXXXX\", \"FXXXXXX\", \"UXXXXXX\", \"UXXXXXX\", \"UXXXXXX\", \"UXXXXXX\", \"UXXXXXX\"],\n      \"account_type\": \"Advisor Master\",\n      \"customer_type\": \"Limited Liability Company\",\n      \"account_capabilities\": \"Cash\",\n      \"trading_permissions\": \"Forex\",\n      \"base_currency\": \"USD\"\n    },\n    \"trades\": [\n      {\n        \"acct_id\": \"UXXXXXX\",\n        \"symbol\": \"AAPL\",\n        \"trade_date_time\": \"2017-07-31, 10:40:19\",\n        \"settle_date\": \"2017-08-03\",\n        \"exchange\": \"-\",\n        \"type\": \"SELL\",\n        \"quantity\": -25,\n        \"price\": 148.55,\n        \"proceeds\": 3713.75,\n        \"comm\": -1.09,\n        \"fee\": 0.00\n      },\n      {\n        \"acct_id\": \"UXXXXXX\",\n        \"symbol\": \"AAPL\",\n        \"trade_date_time\": \"2017-07-31, 10:40:19\",\n        \"settle_date\": \"2017-08-03\",\n        \"exchange\": \"ISLAND\",\n        \"type\": \"SELL\",\n        \"quantity\": -25,\n        \"price\": 148.55,\n        \"proceeds\": 3713.75,\n        \"comm\": -1.09,\n        \"fee\": 0.00\n      }\n    ],\n    \"total\": {\n      \"proceeds\": 3713.75,\n      \"comm\": -1.09,\n      \"fee\": 0.00\n    },\n    \"financial_instrument_information\": {\n      \"symbol\": \"AAPL\",\n      \"description\": \"APPLE INC\",\n      \"conid\": 265598,\n      \"security_id\": \"\",\n      \"multiplier\": 1\n    },\n    \"notes\": [\n      \"Most stock exchange transactions settle on the trade date plus three business days.\",\n      \"Options, futures, and US open-end mutual fund transactions settle on trade date plus one business day.\"\n    ],\n    \"legal_notes\": \"Please promptly report any inaccuracy or discrepancy in this statement.\"\n  }\n}\n```"
+          },
+          {
+            "prompt": "Extract attributes from this trade confirmation",
+            "file_name": "FXXXXXXTrade Confirmation Report July 31, 2017 - Interactive Brokers.mhtml",
+            "lang": "en",
+            "output": "No specific attributes were extracted from the trade confirmation document."
+          },
+          {
+            "prompt": "Extract attributes from this trade confirmation",
+            "file_name": "FXXXXXXTrade Confirmation Report July 31, 2017 - Interactive Brokers.mhtml",
+            "lang": "en",
+            "output": "Agent stopped due to iteration limit or time limit."
+          },
+          {
+            "prompt": "Extract attributes from this trade confirmation",
+            "file_name": "FXXXXXXTrade Confirmation Report July 31, 2017 - Interactive Brokers.mhtml",
+            "lang": "en",
+            "output": "No specific attributes were extracted from the trade confirmation document."
+          }
+        ]
+      }
+    ]
+  },
+  "persisted_at": "2026-07-29T10:34:11.525253Z"
+}

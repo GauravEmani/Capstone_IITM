@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(python rag_store.py)",
+      "Bash(timeout 120 python -c ' *)"
+    ]
+  }
+}

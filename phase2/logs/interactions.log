@@ -1,0 +1,4 @@
+2026-07-25T11:16:14.712091 | INPUT: Can you perform extraction on pdf | RESPONSE: I can read PDF files, but currently I only accept text input.
+2026-07-25T11:25:28.929332 | INPUT: Analyse the document | RESPONSE: You uploaded IITM_AAIA_Week 19_Real-World Applications & Case Studies-1.pdf. In this baseline version, I cannot process files yet — only acknowledge them.
+2026-07-25T11:25:44.915967 | INPUT: Analyse the document  for trade related information | RESPONSE: You uploaded IITM_AAIA_Week 19_Real-World Applications & Case Studies-1.pdf. In this baseline version, I cannot process files yet — only acknowledge them.
+2026-08-01T11:33:58.803199 | INPUT: Extract attributes from this trade confirmation | RESPONSE: You uploaded Trade Confirmation.pdf. In this baseline version, I cannot process files yet — only acknowledge them.

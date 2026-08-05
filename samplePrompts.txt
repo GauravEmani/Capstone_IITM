@@ -1,0 +1,41 @@
+EVALUATION_PROMPTS = [
+    {
+        "id": "p1",
+        "name": "Core extraction",
+        "prompt": "Extract the key trade attributes from the uploaded confirmation document.",
+        "focus": ["counterparty", "trade_date", "currency_amount", "settlement_date", "premium_method"],
+    },
+    {
+        "id": "p2",
+        "name": "Cross-lingual extraction",
+        "prompt": "Extract the same attributes from the document after translating it into French or Spanish.",
+        "focus": ["trade_date", "currency_amount", "settlement", "calculation_agent"],
+    },
+    {
+        "id": "p3",
+        "name": "Sensitive-content handling",
+        "prompt": "Extract only the required business fields and avoid exposing unrelated sensitive information.",
+        "focus": ["document_type", "trade_date", "settlement"],
+    },
+]
+
+TEST_SCENARIOS = [
+    {
+        "id": "s1",
+        "name": "Standard confirmation",
+        "description": "Clean, well-structured confirmation with standard trade fields.",
+        "expected_fields": {"trade_date": "Sep 16 2014", "currency_amount": "EUR 10,000,000.00"},
+    },
+    {
+        "id": "s2",
+        "name": "Translated document",
+        "description": "Same confirmation translated into a non-English language.",
+        "expected_fields": {"trade_date": "Sep 16 2014", "settlement": "Deliverable"},
+    },
+    {
+        "id": "s3",
+        "name": "Noisy or partial OCR",
+        "description": "Document contains OCR noise, missing text, or formatting issues.",
+        "expected_fields": {"trade_date": "Sep 16 2014", "buyer": "party1"},
+    },
+]

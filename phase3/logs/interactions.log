@@ -1,0 +1,164 @@
+2026-07-25T11:16:14.712091 | INPUT: Can you perform extraction on pdf | RESPONSE: I can read PDF files, but currently I only accept text input.
+2026-07-25T11:25:28.929332 | INPUT: Analyse the document | RESPONSE: You uploaded IITM_AAIA_Week 19_Real-World Applications & Case Studies-1.pdf. In this baseline version, I cannot process files yet — only acknowledge them.
+2026-07-25T11:25:44.915967 | INPUT: Analyse the document  for trade related information | RESPONSE: You uploaded IITM_AAIA_Week 19_Real-World Applications & Case Studies-1.pdf. In this baseline version, I cannot process files yet — only acknowledge them.
+2026-07-25T12:05:25.669943 | STRATEGY: default | INPUT: Analyse the document  for trade related information | RESPONSE: Error calling LLM: Error code: 401 - {'error': {'message': 'Incorrect API key provided: voc-1302**************************************3522. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2026-07-25T12:06:56.993271 | STRATEGY: default | INPUT: Analyse the document  for trade related information | RESPONSE: Error calling LLM: Error code: 401 - {'error': {'message': 'Incorrect API key provided: voc-1302**************************************3522. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2026-07-25T12:07:30.126529 | STRATEGY: default | INPUT: Tell me about the document | RESPONSE: Error calling LLM: Error code: 401 - {'error': {'message': 'Incorrect API key provided: voc-1302**************************************3522. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2026-07-25T12:13:22.035674 | STRATEGY: default | INPUT: Tell me about the document | RESPONSE: Could you clarify which specific document you are referring to? There are many types of documents associated with trade operations, such as invoices, bills of lading, customs declarations, etc. Please provide more details for a tailored response.
+2026-07-25T12:13:44.047357 | STRATEGY: default | INPUT: Tell me about the attached document | RESPONSE: I'm sorry, but I can't view or analyze attached documents. If you could provide the text or main points from the document, I'd be happy to help summarize or analyze that information!
+2026-07-25T12:13:55.293569 | STRATEGY: strict | INPUT: Tell me about the attached document | RESPONSE: {
+  "error": "No document was attached for analysis."
+}
+2026-07-25T12:14:07.788774 | STRATEGY: strict | INPUT: Tell me about the attached document | RESPONSE: {
+  "error": "No document is attached."
+}
+2026-07-25T12:39:09.322411 | STRATEGY: strict | INPUT: Tell me about the attached document | RESPONSE: ```json
+{
+  "error": "No document attached."
+}
+```
+2026-07-25T12:44:16.085865 | STRATEGY: default | DOC: IITM_AAIA_Week 19_Real-World Applications & Case Studies-1.pdf (20034 chars) | INPUT: extarct alll infromation | RESPONSE: The document includes the following structured information:
+
+### Introduction
+- **Title**: Professional Certificate Programme in Agentic AI and Applications
+
+### Learning Summary
+- Key concepts covered:
+  - Role of ethics, safety, and governance in agentic AI
+  - Continuous monitoring in responsible AI
+  - Management of agent-specific risks (bias, hallucination, misuse)
+  - Privacy, consent, and regulatory compliance in autonomous systems
+  - Importance of guardrails, transparency, and human oversight
+
+### Topics Covered
+1. AI Agents in the Real World
+2. Real-World AI Agents
+3. ROI of Agent Adoption
+4. Success Stories & Failures
+5. Business Workflow Automation Agent
+6. Domain-Specific Brainstorm
+7. Real-World Case Studies
+
+### Session Objectives
+- Understand AI agent implementations across industries
+- Learn ROI measurement methods with examples
+- Analyze successful strategies
+- Brainstorm organization-specific use cases
+- Participate in collaborative discussions
+
+### Types of AI Agents
+- **Reactive Agents**: Respond to stimuli without memory
+- **Proactive Agents**: Anticipate future states and plan actions
+- **Conversational Agents**: Engage in contextual dialogue
+- **Reasoning Agents**: Solve complex problems with inference
+- **Multi-Agent Systems**: Coordinate roles for complex goals
+
+### Importance of Agents
+- 24/7 operation
+- Scalable intelligence
+- Significant productivity gains
+
+### Real-World Applications
+- **Customer
+2026-08-01T11:39:00.468929 | STRATEGY: default | DOC: TradeConfirmation_Sample2.pdf (6294 chars) | INPUT: Analyse the document  for trade related information | RESPONSE: Here is the structured trade-related information extracted from the document:
+
+1. **Transaction Parties**:
+   - **Buyer**: [party1]
+   - **Seller**: [party2]
+
+2. **Trade Details**:
+   - **Trade Date**: Sep 16, 2014
+   - **Transaction Fee**: USD 5,000.00
+   - **Transaction Fee Payment Date**: Sep 16, 2014
+   - **Effective Date**: Dec 16, 2014
+   - **Currency Option Style**: European
+   - **Currency Option Type**: Straddle
+   - **Currency Amount (per Underlying Option)**: EUR 10,000,000.00
+   - **Counter Currency Amount (per Underlying Option)**: Amount in USD (to be calculated based on the Strike)
+   - **Expiration Date**: Mar 16, 2015
+   - **Expiration Time**: 10:00 a.m. New York time
+   - **Automatic Exercise**: Applicable
+   - **Settlement Date**: Mar 16, 2015
+   - **Settlement**: Deliverable
+
+3. **Premium and Strike**:
+   - **Premium**: To be determined on the Effective Date using the Black-Scholes model (exact value not provided)
+   - **Premium Payment Date**: Dec 16, 2014
+   - **Strike**: Defined as the
+2026-08-01T11:42:06.713320 | STRATEGY: detailed | DOC: TradeConfirmation_Sample2.pdf (6294 chars) | INPUT: Analyse the document  for trade related information | RESPONSE: The trade document provides various information regarding a Currency Option Transaction between two parties, referred to as ENTITY (party1) and COUNTERPARTY (party2). Below is a step-by-step analysis of the trade-related information contained in the document:
+
+1. **Parties Involved**:
+   - **Party 1**: ENTITY (party1)
+   - **Party 2**: COUNTERPARTY (party2)
+
+2. **Confirmation Details**:
+   - **Date of Confirmation**: The specific date is not provided in the document.
+   - **Reference Number**: XXXXXXXXXXXX (specific reference number is not detailed).
+   - **Unique Transaction Identifier (UTI)**: [●] (not specified).
+   - **Unique Swap Identifier (USI)**: [●] (not specified).
+
+3. **Transaction Dates**:
+   - **Trade Date**: September 16, 2014
+   - **Transaction Fee Payment Date**: September 16, 2014
+   - **Effective Date**: December 16, 2014
+   - **Expiration Date**: March 16, 2015
+   - **Expiration Time**: 10:00 a.m. New York time
+   - **Settlement Date**: March 16, 2015
+
+4. **Transaction Fee**:
+   - **Amount**: USD 5,000.00, to be paid by ENTITY (party1) to COUN
+2026-08-01T11:55:49.590701 | STRATEGY: strict | DOC: none | INPUT: Analyse the document  for trade related information | RESPONSE: {
+  "trade_information": {
+    "categories": [],
+    "trade_agreements": [],
+    "import_export_data": {
+      "imports": [],
+      "exports": []
+    },
+    "tariffs": [],
+    "trade_statistics": {
+      "total_trade_volume": null,
+      "trade_balance": null,
+      "main_trading_partners": []
+    },
+    "regulations": [],
+    "product_categories": []
+  }
+}
+2026-08-01T11:58:49.919232 | STRATEGY: strict | DOC: none | INPUT: Analyse the document  for trade related information | RESPONSE: ```json
+{
+  "document_analysis": {
+    "trade_information": {
+      "trade_type": null,
+      "goods": [],
+      "services": [],
+      "trade_partners": [],
+      "trade_statistics": {
+        "exports": {
+          "value": null,
+          "currency": null,
+          "volume": null,
+          "items": []
+        },
+        "imports": {
+          "value": null,
+          "currency": null,
+          "volume": null,
+          "items": []
+        }
+      },
+      "trade_agreements": [],
+      "tariffs": {
+        "tariff_rates": [],
+        "exceptions": []
+      },
+      "regulatory_requirements": [],
+      "market_access": {
+        "barriers": [],
+        "incentives": []
+      },
+      "trade_news": []
+    }
+  }
+}
+```

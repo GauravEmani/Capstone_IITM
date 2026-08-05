@@ -1,0 +1,18 @@
+{
+  "long_term": {
+    "archived_sessions": [
+      {
+        "archived_at": "2026-07-29T13:08:42.760867",
+        "entries": [
+          {
+            "prompt": "Extract attributes from this trade confirmation",
+            "file": "Trade Confirmation.pdf",
+            "lang": "en",
+            "output": "The extraction of trade attributes was not successful as the document did not fit the expected criteria for trade reconciliation."
+          }
+        ]
+      }
+    ]
+  },
+  "persisted_at": "2026-07-29T07:38:42.760867Z"
+}

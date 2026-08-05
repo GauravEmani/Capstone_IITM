@@ -1,0 +1,6 @@
+Steps:
+1. Validate requester identity and role.
+2. Check if access request is approved by line manager.
+3. Ensure compliance with IAM policies.
+4. Mask sensitive identifiers before processing.
+5. Route request to IAM team for provisioning.
